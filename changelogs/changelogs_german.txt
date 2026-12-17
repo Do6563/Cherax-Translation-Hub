@@ -1,3 +1,15 @@
+[5.53.2 EE / 5.44.2 LE]
+
+- Schutzmaßnahmen verbessert
+- Verschiedene Fehler behoben
+
+
+
+
+
+
+
+
 [5.53.1 EE / 5.44.1 LE]
 
 - Größenanpassung für Spieler-Info-Fenster hinzugefügt
