@@ -1,3 +1,15 @@
+[5.53.2 EE / 5.44.2 LE]
+
+- Peningkatan Proteksi
+- Perbaikan Berbagai Bug
+
+
+
+
+
+
+
+
 [5.53.1 EE / 5.44.1 LE]
 
 - Membuat Jendela Informasi Pemain dapat diubah ukurannya
