@@ -1,3 +1,15 @@
+[5.53.2 EE / 5.44.2 LE]
+
+- Cải thiện mục Bảo vệ
+- Sửa các lỗi khác nhau
+
+
+
+
+
+
+
+
 [5.53.1 EE / 5.44.1 LE]
 
 - Đã cho phép thay đổi kích thước Cửa Sổ Thông Tin Người Chơi
